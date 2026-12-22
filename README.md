@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Segundo Mansilla</h1>
+<h3 align="center">Computer Science Student @ UCT | Building software, Linux systems & IoT projects.</h3>
 
-<!--
-**MansillsRich/MansillsRich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on **Wynik-app** (Python/Kivy) and **GasSafe** (ESP32 IoT).
+- 🌱 Focused on **Backend development, Linux administration & Docker**.
+- 🚀 Open to **IT Internships starting March 2027** (Temuco or Remote).
+- 📫 How to reach me: **mansillasrich@gmail.com**
+- 📄 Know more about me on **[LinkedIn](https://www.linkedin.com/in/segundo-richard-mansilla/)**
+- 📸 Connect with me on **[Instagram](https://www.instagram.com/richii_oal/)**
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,py,php,js,html,css,mysql,linux,docker,git,arduino" />
+  </a>
+</p>
+
+<br/>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MansillsRich&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+</p>
